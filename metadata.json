@@ -1,0 +1,7 @@
+{
+  "name": "NEO-INTEL: Market Intelligence Cockpit",
+  "description": "An autonomous, high-contrast real-time market-intelligence system designed for situational awareness, pressure detection, and institutional-grade decision making.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

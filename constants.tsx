@@ -1,0 +1,31 @@
+
+import React from 'react';
+
+export const COLORS = {
+  CYAN: '#00f5ff',
+  MAGENTA: '#ff00ff',
+  ELECTRIC_GREEN: '#39ff14',
+  AMBER: '#ffbf00',
+  RED: '#ff3131',
+  BASE: '#09090b',
+  GRAPHITE: '#18181b',
+  BORDER: '#27272a'
+};
+
+export const REGIME_COLORS = {
+  COMPRESSION: COLORS.CYAN,
+  EXPANSION: COLORS.ELECTRIC_GREEN,
+  TRANSITION: COLORS.AMBER
+};
+
+export const RISK_COLORS = {
+  'RISK-ON': COLORS.ELECTRIC_GREEN,
+  'RISK-OFF': COLORS.RED,
+  'MIXED': COLORS.AMBER
+};
+
+export const POLICY_COLORS = {
+  TIGHTENING: COLORS.MAGENTA,
+  EASING: COLORS.CYAN,
+  NEUTRAL: COLORS.AMBER
+};
